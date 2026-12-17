@@ -1,185 +1,181 @@
-# Hi, I'm Divyansh Sharma 👋
 
-### MCA Student at NIT Patna | Data Science | AI & Machine Learning
+<h1 align="center">Hi 👋, I'm Divyansh Sharma</h1>
 
-I am pursuing my Master of Computer Applications (MCA) at the National Institute of Technology, Patna.
+<h3 align="center">
+MCA Student at NIT Patna | Data Science & AI/ML
+</h3>
 
-I enjoy solving problems and building projects in **Artificial Intelligence, Machine Learning, Data Science, NLP, Computer Vision, and Web Development.**
-
-\<p align="center">
-&#x20; \<a href="[https://divyansh-portfolio-mtpq.onrender.com/](https://divyansh-portfolio-mtpq.onrender.com/)">
-&#x20;   Portfolio
-&#x20; \</a> •
-&#x20; \<a href="[https://www.linkedin.com/in/divyanshsharma17/](https://www.linkedin.com/in/divyanshsharma17/)">
-&#x20;   LinkedIn
-&#x20; \</a> •
-&#x20; \<a href="mailto\:divyanshs.mca24\@nitp.ac.in">
-&#x20;   Email
-&#x20; \</a> •
-&#x20; \<a href="[https://github.com/DivyanshSharmaji](https://github.com/DivyanshSharmaji)">
-&#x20;   GitHub
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/divyanshsharma17/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:divyansh.mca24@nitp.ac.in">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 MCA student at NIT Patna (Expected Graduation: June 2027).
-- 📊 Interested in Data Science, Artificial Intelligence and Machine Learning.
-- 🧠 Explore Deep Learning, NLP, Computer Vision and Generative AI.
-- 💻 Work with Python, Java, C++, SQL and web technologies.
-- 🏆 Secured AIR 534 in NIMCET.
-- 🚀 Interested in building practical solutions through technology.
+I am a Master of Computer Applications student at
+the National Institute of Technology, Patna, with
+an interest in Data Science, Artificial Intelligence
+and Machine Learning.
+
+- 🎓 Pursuing MCA at NIT Patna
+- 📊 Interested in Data Science and Machine Learning
+- 🧠 Exploring Deep Learning, NLP and Computer Vision
+- 💻 Enjoy building practical projects using Python
+  and modern AI/ML technologies
+- 🏆 Secured AIR 534 in NIMCET
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### Programming Languages
 
-Python • Java • C • C++ • SQL
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css,js,mysql" />
+</p>
 
-**Web Development & APIs**
+### AI, Machine Learning & Data Science
 
-HTML • CSS • JavaScript • React • FastAPI • REST APIs
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv" />
+</p>
 
-**Databases**
+- NumPy, Pandas, Scikit-learn
+- Machine Learning and Deep Learning
+- Natural Language Processing (NLP)
+- Computer Vision
+- Transformers, Vision Transformers (ViT)
+- Generative AI and Large Language Models
+- TF-IDF, KNN and Recommendation Systems
+- PEFT and LoRA
 
-PostgreSQL • MongoDB • SQLite • Firebase • MySQL Workbench
+### Development Tools & Platforms
 
-**Data Science & Machine Learning**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,aws" />
+</p>
 
-NumPy • Pandas • Scikit-learn • Probability & Statistics • Linear Algebra • Data Mining • Machine Learning • Deep Learning
+- Streamlit, Jupyter Notebook, Anaconda
+- Tableau, Kaggle
+- Apache Hadoop and Apache Spark
+- Kubernetes and MLOps
+- MySQL Workbench
 
-**Artificial Intelligence**
+### Core Computer Science
 
-Natural Language Processing (NLP) • Computer Vision • Generative AI • Large Language Models (LLMs) • Transformers • MLOps
-
-**Frameworks & Technologies**
-
-PyTorch • OpenCV • NLTK • Streamlit • TF-IDF • KNN • CLIP • Vision Transformers (ViT) • UNet • UNet++ • PEFT (LoRA) • IndicTrans2
-
-**Big Data & Cloud**
-
-Apache Hadoop • Apache Spark • AWS
-
-**Developer Tools**
-
-Git • GitHub • VS Code • Jupyter Notebook • Anaconda • Kaggle • Tableau • Linux • Docker • Kubernetes • Cisco Packet Tracer
-
-**Core Computer Science**
-
-Data Structures & Algorithms (DSA) • Object-Oriented Programming (OOP) • DBMS • Operating Systems • Computer Networks
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. MEDIA MARK – Secure Multimedia Watermarking
+### 1. MEDIA MARK
+**Secure Multimedia Watermarking Using Vision Transformers**
 
-**Technologies:** Python, PyTorch, Transformers, AES-CTR, Word2Vec, CLIP, Vision Transformers
+🛠️ Python | PyTorch | Transformers | ViT | CLIP | AES-CTR
 
-- Developed a framework for multimedia copyright protection.
-- Encoded text using a Transformer Encoder and embedded it into images using a Vision Transformer (ViT).
-- Implemented watermark extraction and text recovery using a ViT Extractor and Transformer Decoder.
-- Used CLIP embeddings and an FCNN for classification.
+- Developed a multimedia copyright protection framework.
+- Encoded text using a Transformer Encoder and
+  embedded it into images through a ViT Embedder.
+- Implemented watermark extraction using a ViT
+  Extractor and Transformer Decoder.
+- Used CLIP embeddings and FCNN for classification.
 
-🔗 [View Project Repository](https://github.com/DivyanshSharmaji/MediaMark)
+🔗 **Repository:** PASTE_MEDIA_MARK_REPOSITORY_URL
+
+---
 
 ### 2. E-Learning Content Recommendation System
 
-**Technologies:** Python, Streamlit, NLTK, Scikit-learn, TF-IDF, KNN
+🛠️ Python | Streamlit | NLTK | Scikit-learn | TF-IDF | KNN
 
-- Built a system that recommends courses based on user queries.
-- Used TF-IDF, KNN and cosine similarity for recommendations.
+- Developed a course recommendation system using
+  TF-IDF, KNN and cosine similarity.
 - Applied NLP preprocessing and query expansion.
-- Integrated Rocchio's relevance feedback to improve recommendations.
-- Developed an interactive application using Streamlit.
+- Integrated Rocchio's relevance feedback method.
+- Built an interactive application using Streamlit.
 
-🔗 [View Project Repository](https://github.com/DivyanshSharmaji/E-Learning-Content-Recommendation-System)
+🔗 **Repository:** PASTE_E_LEARNING_REPOSITORY_URL
+
+---
 
 ### 3. Liver Tumor Detection Using UNet and UNet++
 
-**Technologies:** Python, PyTorch, OpenCV, NumPy, Matplotlib
+🛠️ Python | PyTorch | OpenCV | NumPy | Matplotlib
 
-- Developed deep learning models for liver tumor segmentation from CT scans.
 - Implemented UNet, UNet++ and pruned UNet++ models.
-- Used the LiTS dataset.
-- Applied a combination of Binary Cross-Entropy and Dice Loss for image segmentation.
+- Worked with CT scan images from the LiTS dataset.
+- Implemented a hybrid Binary Cross-Entropy and
+  Dice Loss for image segmentation.
 
-🔗 [View Project Repository](https://github.com/DivyanshSharmaji/Liver-Tumor-Detection-using-Image-Segmentation-Models-UNet-and-UNet-)
+🔗 **Repository:** PASTE_LIVER_TUMOR_REPOSITORY_URL
 
-### 4. English-to-Assamese Language Translation
+---
 
-**Technologies:** Python, Transformers, IndicTrans2, PEFT (LoRA), SentencePiece, SacreBLEU
+### 4. Low Resource Indic Language Translation
 
-- Developed a low-resource English-to-Assamese translation model.
+**English → Assamese Using Transfer Learning**
+
+🛠️ Python | Transformers | IndicTrans2 | PEFT | LoRA | SentencePiece
+
+- Developed an English-to-Assamese translation model.
 - Used IndicTrans2 and SentencePiece tokenization.
-- Applied LoRA fine-tuning to reduce computational requirements.
+- Applied LoRA fine-tuning to reduce computational cost.
 - Achieved a reported BLEU score of 0.73 using SacreBLEU.
 
-🔗 [View Project Repository (hosted by SIDDHIDATRI)](https://github.com/SIDDHIDATRI/Low-Resource-Indic-Translation-English-to-Assamese-)
-
-### More Projects
-
-**5. Palm Leaf Manuscript ROI Extraction**
-
-Worked on extracting text regions from old palm-leaf manuscripts.
-
-🔗 [View Repository](https://github.com/DivyanshSharmaji/Palm_Leaf_Manuscript_ROI)
-
-**6. Quick Aid – Emergency Assistance Website**
-
-A web-based project providing emergency guidance, first-aid information and location-sharing functionality.
-
-🔗 [View Repository](https://github.com/DivyanshSharmaji/Quick-Aid-Project) | [Live Website](https://quickaidfirst.netlify.app/)
+🔗 **Repository:** PASTE_TRANSLATION_REPOSITORY_URL
 
 ---
 
 ## 🎓 Education
 
-| Degree | Institution                             | Result                 |
-| ------ | --------------------------------------- | ---------------------- |
-| MCA    | National Institute of Technology, Patna | 9.41/10 (4th Semester) |
-| BCA    | MASMS, Jaipur                           | 80.1%                  |
-
-**Expected MCA Graduation:** June 2027
+| Degree | Institution | Result |
+|---|---|---|
+| MCA | NIT Patna | 9.41/10 (4th Sem) |
+| BCA | MASMS, Jaipur | 80.1% |
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Certifications
 
-- Secured **All India Rank 534 in NIMCET**.
-- Achieved **1st Runner-Up** position in ZEPHYR – King of Codes.
-
----
-
-## 📜 Certifications & Participation
-
-- NPTEL – An Introduction to LLMs (Elite + Silver).
-- NPTEL – Applied Accelerated AI (Elite + Silver).
-- CodeClash 1.0 Coding Competition.
-- Code-Detox (Version25 – NIT Trichy).
-- MAISM National Hackathon.
+- AIR 534 in NIMCET
+- 1st Runner-Up in ZEPHYR - King of Codes
+- NPTEL: An Introduction to LLMs (Elite + Silver)
+- NPTEL: Applied Accelerated AI (Elite + Silver)
 
 ---
 
-## 💻 Coding Profiles
+## 📊 GitHub Statistics
 
-- [LeetCode](https://leetcode.com/u/Donji/)
-- [CodeChef](https://www.codechef.com/users/donji_17)
-- [GeeksforGeeks](https://www.geeksforgeeks.org/user/divyansh04t2qg/)
-
----
-
-## 📫 Let's Connect
-
-- **Email:** [divyansh.mca24@nitp.ac.in](mailto\:divyansh.mca24@nitp.ac.in)
-- **LinkedIn:** [divyanshsharma17](https://www.linkedin.com/in/divyanshsharma17/)
-- **Portfolio:** [Visit My Website](https://divyansh-portfolio-mtpq.onrender.com/)
-- **GitHub:** [DivyanshSharmaji](https://github.com/DivyanshSharmaji)
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=DivyanshSharmaji&show_icons=true&hide_border=true"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=DivyanshSharmaji&layout=compact&hide_border=true"
+    height="165"
+  />
+</p>
 
 ---
 
-\<p align="center">   Thanks for visiting my GitHub profile! 😊 \</p>
+## 🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/divyanshsharma17/
+- Email: divyansh.mca24@nitp.ac.in
+- GitHub: https://github.com/DivyanshSharmaji
+
+<p align="center">
+  Thank you for visiting my profile! 😊
+</p>
